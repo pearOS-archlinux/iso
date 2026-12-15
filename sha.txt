@@ -1,1 +1,1 @@
-9f3cab6015c99cf013d4a0d62a04312809c6a2d21999a00463ebbb6ea125452c  /__w/iso/iso/pearOS-NiceC0re-2026.11-x86_64.iso
+2170db42358fdf52ff3bf5aac88d3ec651f210379e5dbcad442eb1d69352cd4c  /__w/iso/iso/pearOS-NiceC0re-2026.12-x86_64.iso
