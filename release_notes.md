@@ -1,6 +1,23 @@
-# `Last update: 02 Nov 2026, 07:30 P.M.`
+# `Last update: 15 Dec 2026`
 
 # Changelog
+
+# 15 Dec 2026
+## information
+https://pearos.xyz | https://nicec0re.pearos.xyz
+
+* **New monthly build, 26.12**: booted, installed onto a virtual disk and used before publishing, as every ISO
+* Updated desktop: KDE Plasma and KWin 6.8.4, Qt 6.12.1
+* Updated kernel: CachyOS LTS 6.18.66
+* Updated graphics: Mesa 26.3.1, NVIDIA driver 620.85
+* Liquid Gel rebuilt for KWin 6.8.3 and 6.8.4
+* Fixed the installer not opening with the newest partitioning library (`libkpmcore.so.13` missing): Calamares was rebuilt
+
+### Known bugs:
+* Light mode only changes windows and apps, the menu bar, Dock and widgets stay dark
+* Some NVIDIA users report graphical glitches (investigating)
+* Other bugs: Please use the Issues tab in this repo. Thank you
+
 
 # 02 Nov 2026
 ## information
